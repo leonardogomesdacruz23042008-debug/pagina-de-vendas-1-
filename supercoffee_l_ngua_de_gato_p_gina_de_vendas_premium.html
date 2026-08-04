@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperCoffee Língua de Gato 380g | Caffeine Army Oficial</title>
+    
+    <!-- SEO & Meta Tags -->
+    <meta name="description" content="SuperCoffee Língua de Gato 380g Caffeine Army. Energia limpa, foco contínuo e o sabor irresistível de chocolate ao leite. 30 porções com Cafeína, Q10, L-Carnitina e Taurina. Compre com Frete Grátis e 10% OFF no Pix.">
+    <meta property="og:title" content="SuperCoffee Língua de Gato 380g — Energia, Foco e Sabor Indulgente">
+    <meta property="og:description" content="O suplemento funcional com 30 porções de pura performance. Vegano, sem glúten, com Q10, Taurina e L-Carnitina.">
+    <meta property="og:type" content="product">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0E0E10',
+                            card: '#18181B',
+                            gold: '#D4AF37',
+                            goldHover: '#E5C158',
+                            chocolate: '#8B5A2B',
+                            cocoa: '#6F4E37',
+                            green: '#22C55E',
+                            grayText: '#A1A1AA'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0E0E10;
+            color: #FFFFFF;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF 0%, #E5C158 50%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow {
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-gold-glow {
+            background: linear-gradient(135deg, #E5C158 0%, #D4AF37 100%);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-gold-glow:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 12px 35px rgba(212, 175, 55, 0.5);
+            background: linear-gradient(135deg, #F0D270 0%, #E5C158 100%);
+        }
+
+        .glass-card {
+            background: rgba(24, 24, 27, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            transform: translateY(-5px);
+        }
+
+        /* Pulse animation for stock */
+        @keyframes pulse-subtle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.85; transform: scale(1.03); }
+        }
+        .pulse-badge {
+            animation: pulse-subtle 2s infinite ease-in-out;
+        }
+
+        /* Hide scrollbar for gallery */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-gold selection:text-black">
+
+    <!-- Top Countdown & Stock Alert Bar -->
+    <div id="top-bar" class="bg-gradient-to-r from-brand-chocolate via-brand-dark to-brand-cocoa text-white py-2 px-4 text-xs sm:text-sm font-medium border-b border-brand-gold/20 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 sm:gap-4 text-center">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-brand-green animate-ping"></span>
+                <span class="text-gray-200">⚡ Oportunidade Especial: <strong>Frete Grátis</strong> para todo o Brasil</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-brand-gold font-semibold">Oferta encerra em:</span>
+                <div class="font-mono bg-black/60 px-2 py-0.5 rounded border border-brand-gold/30 text-brand-gold font-bold" id="timer">
+                    01:57:42
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Branding Bar -->
+    <header class="py-4 px-4 sm:px-8 border-b border-white/5 bg-brand-dark/90 backdrop-blur-md sticky top-[37px] sm:top-[33px] z-40">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-chocolate to-black p-0.5 border border-brand-gold/40 flex items-center justify-center font-heading font-extrabold text-brand-gold text-lg">
+                    CA
+                </div>
+                <div>
+                    <span class="font-heading font-bold text-lg text-white tracking-wider uppercase block leading-none">CAFFEINE ARMY</span>
+                    <span class="text-[10px] text-brand-gold uppercase tracking-widest font-semibold">Revendedor Oficial</span>
+                </div>
+            </div>
+            
+            <a href="https://www.mercadolivre.com.br/supercoffee-lingua-de-gato-380g-caffeine-army/p/MLB42684445?pdp_filters=item_id%3AMLB5400016542&matt_tool=38524122&ua=o3B2pFoeSzziTLvgR6lKvqni_RBAKWqc__HyRKc2qZgi3VBt#origin=share&sid=share&wid=MLB5400016542&action=copy" 
+               target="_blank" 
+               rel="noopener" 
+               class="hidden md:flex items-center gap-2 bg-brand-card hover:bg-white/10 px-4 py-2 rounded-full border border-white/10 text-xs font-semibold text-gray-200 transition">
+                <span>Ir para Checkout Seguro</span>
+                <i class="fa-solid font-xs fa-arrow-right text-brand-gold"></i>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO 1: HERO SECTION -->
+        <section class="relative py-8 lg:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <!-- Background Radial Glow -->
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[500px] h-[300px] sm:h-[500px] bg-brand-gold/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+                
+                <!-- Left Column: Gallery & Product Visuals -->
+                <div class="lg:col-span-6 lg:sticky lg:top-28">
+                    <!-- Rating Badge -->
+                    <div class="inline-flex items-center gap-2 bg-brand-card px-3.5 py-1.5 rounded-full border border-brand-gold/30 mb-4 text-xs sm:text-sm">
+                        <div class="flex text-brand-gold text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="font-bold text-white">4.9 / 5.0</span>
+                        <span class="text-gray-400">| +10.526 avaliações verificadas</span>
+                    </div>
+
+                    <!-- Main Showcase Image Card -->
+                    <div class="relative group rounded-2xl overflow-hidden bg-gradient-to-b from-brand-card to-black p-6 border border-white/10 text-center mb-4 shadow-2xl">
+                        <!-- Top Badges on Image -->
+                        <div class="absolute top-4 left-4 flex flex-col gap-2 z-10">
+                            <span class="bg-brand-gold text-black font-extrabold text-[10px] sm:text-xs px-2.5 py-1 rounded-md uppercase tracking-wider shadow">
+                                Edição Limitada
+                            </span>
+                            <span class="bg-brand-chocolate text-white font-bold text-[10px] sm:text-xs px-2.5 py-1 rounded-md shadow">
+                                Sabor Língua de Gato
+                            </span>
+                        </div>
+                        
+                        <div class="absolute top-4 right-4 z-10">
+                            <button onclick="openLightbox()" class="w-9 h-9 rounded-full bg-black/60 hover:bg-black text-white flex items-center justify-center border border-white/20 transition">
+                                <i class="fa-solid fa-expand text-sm"></i>
+                            </button>
+                        </div>
+
+                        <!-- Product Main Image -->
+                        <img id="main-product-img" 
+                             src="https://placehold.co/600x600/18181B/E5C158?text=SuperCoffee+380g%0AL%C3%ADngua+de+Gato" 
+                             alt="Lata do SuperCoffee Língua de Gato 380g Caffeine Army sabor chocolate ao leite" 
+                             class="w-full h-auto max-h-[420px] object-contain mx-auto transition-all duration-500 transform group-hover:scale-105">
+
+                        <p class="text-xs text-gray-500 mt-2 italic">Passe o cursor ou clique para zoom interativo</p>
+                    </div>
+
+                    <!-- Gallery Thumbnails -->
+                    <div class="grid grid-cols-4 gap-3">
+                        <button onclick="changeImage('https://placehold.co/600x600/18181B/E5C158?text=SuperCoffee+380g%0AL%C3%ADngua+de+Gato', this)" class="thumb-btn border-2 border-brand-gold rounded-xl overflow-hidden bg-brand-card p-1 transition">
+                            <img src="https://placehold.co/150x150/18181B/E5C158?text=Lata+Frontal" alt="SuperCoffee Lata Frontal" class="w-full h-16 object-contain rounded-lg">
+                        </button>
+                        <button onclick="changeImage('https://placehold.co/600x600/18181B/FFFFFF?text=Tabela+e+Ativos%0ACafe%C3%ADna+Q10+Taurina', this)" class="thumb-btn border-2 border-transparent hover:border-brand-gold/50 rounded-xl overflow-hidden bg-brand-card p-1 transition">
+                            <img src="https://placehold.co/150x150/18181B/FFFFFF?text=Ingredientes" alt="Ingredientes Funcionais" class="w-full h-16 object-contain rounded-lg">
+                        </button>
+                        <button onclick="changeImage('https://placehold.co/600x600/18181B/8B5A2B?text=Preparo+Cremoso%0ATextura+Aveludada', this)" class="thumb-btn border-2 border-transparent hover:border-brand-gold/50 rounded-xl overflow-hidden bg-brand-card p-1 transition">
+                            <img src="https://placehold.co/150x150/18181B/8B5A2B?text=Preparo" alt="Preparo do SuperCoffee" class="w-full h-16 object-contain rounded-lg">
+                        </button>
+                        <button onclick="changeImage('https://placehold.co/600x600/18181B/22C55E?text=Selos%3A+Vegano%0ASem+Gl%C3%BAten+30+Doses', this)" class="thumb-btn border-2 border-transparent hover:border-brand-gold/50 rounded-xl overflow-hidden bg-brand-card p-1 transition">
+                            <img src="https://placehold.co/150x150/18181B/22C55E?text=Certificados" alt="Selos Vegano e Sem Glúten" class="w-full h-16 object-contain rounded-lg">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Commercial Copy & Checkout Trigger -->
+                <div class="lg:col-span-6 flex flex-col justify-between">
+                    <div>
+                        <!-- Brand Subhead -->
+                        <div class="flex items-center gap-2 text-brand-gold text-xs font-extrabold uppercase tracking-widest mb-2">
+                            <span>CAFFEINE ARMY®</span>
+                            <span>•</span>
+                            <span>SUPLEMENTO FUNCIONAL 380G</span>
+                        </div>
+
+                        <!-- H1 Headline -->
+                        <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-4">
+                            A evolução da sua energia diária. Agora com o sabor irresistível de <span class="gold-gradient-text">Língua de Gato</span>.
+                        </h1>
+
+                        <!-- Subtitle -->
+                        <p class="text-gray-300 text-base sm:text-lg leading-relaxed mb-6 font-normal">
+                            Foco de alta performance, clareza mental e energia contínua <strong class="text-white font-semibold">sem o crash do café comum</strong>. A combinação perfeita entre nutrição funcional avançada e prazer indulgente.
+                        </p>
+
+                        <!-- Key Bullets Summary -->
+                        <div class="grid grid-cols-2 gap-3 mb-6 bg-brand-card/50 p-4 rounded-xl border border-white/5 text-xs sm:text-sm">
+                            <div class="flex items-center gap-2 text-gray-200">
+                                <i class="fa-solid fa-bolt text-brand-gold"></i>
+                                <span><strong>30 Doses</strong> de Alta Performance</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-gray-200">
+                                <i class="fa-solid fa-mug-hot text-brand-chocolate"></i>
+                                <span>Sabor <strong>Chocolate ao Leite</strong></span>
+                            </div>
+                            <div class="flex items-center gap-2 text-gray-200">
+                                <i class="fa-solid fa-seedling text-brand-green"></i>
+                                <span><strong>100% Vegano</strong> & Sem Glúten</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-gray-200">
+                                <i class="fa-solid fa-atom text-brand-gold"></i>
+                                <span><strong>Q10 + Taurina + Carnitina</strong></span>
+                            </div>
+                        </div>
+
+                        <!-- Price Box Section -->
+                        <div class="bg-gradient-to-br from-brand-card via-black to-brand-card p-6 rounded-2xl border border-brand-gold/30 mb-6 relative overflow-hidden">
+                            <div class="absolute -right-10 -bottom-10 w-32 h-32 bg-brand-gold/10 rounded-full blur-2xl"></div>
+
+                            <div class="flex items-baseline gap-3 mb-1">
+                                <span class="text-gray-400 text-sm line-through">de R$ 184,00</span>
+                                <span class="bg-brand-green/20 text-brand-green text-xs px-2.5 py-0.5 rounded-full font-bold">10% OFF no Pix</span>
+                            </div>
+
+                            <div class="flex items-baseline gap-2 mb-2">
+                                <span class="text-gray-300 text-sm font-semibold">Por apenas:</span>
+                                <span class="text-4xl sm:text-5xl font-heading font-extrabold text-brand-green tracking-tight">R$ 165,60</span>
+                                <span class="text-xs text-gray-400">à vista no Pix</span>
+                            </div>
+
+                            <div class="text-sm text-gray-300 font-medium mb-4">
+                                ou em até <strong class="text-white">6x de R$ 30,66 sem juros</strong> no cartão (até 8x sem juros)
+                            </div>
+
+                            <!-- Live Stock & Shipping Status -->
+                            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 pt-3 border-t border-white/10 text-xs">
+                                <div class="flex items-center gap-2 text-brand-green font-medium">
+                                    <i class="fa-solid fa-truck-fast"></i>
+                                    <span>Frete Grátis Prioritário disponível</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 text-amber-400 font-semibold pulse-badge">
+                                    <i class="fa-solid fa-fire"></i>
+                                    <span>+50 mil unidades vendidas</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CTA Button Anchor linked directly to Mercado Livre Affiliate Link -->
+                        <div class="space-y-3">
+                            <a id="main-cta-btn"
+                               href="https://www.mercadolivre.com.br/supercoffee-lingua-de-gato-380g-caffeine-army/p/MLB42684445?pdp_filters=item_id%3AMLB5400016542&matt_tool=38524122&ua=o3B2pFoeSzziTLvgR6lKvqni_RBAKWqc__HyRKc2qZgi3VBt#origin=share&sid=share&wid=MLB5400016542&action=copy" 
+                               target="_blank" 
+                               rel="noopener" 
+                               class="btn-gold-glow block w-full py-5 px-8 rounded-xl text-center font-heading font-extrabold text-black text-lg sm:text-xl uppercase tracking-wider relative group overflow-hidden">
+                                <div class="flex items-center justify-center gap-3 relative z-10">
+                                    <span>CONFIRA O PRODUTO AGORA</span>
+                                    <i class="fa-solid fa-arrow-right text-black group-hover:translate-x-1 transition-transform"></i>
+                                </div>
+                            </a>
+
+                            <div class="text-center">
+                                <span class="text-[11px] text-gray-400 font-medium tracking-wide">
+                                    ⚡ Redirecionamento Direto para o Checkout Oficial no Mercado Livre
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Micro Trust Seals Below CTA -->
+                        <div class="grid grid-cols-3 gap-2 mt-6 pt-6 border-t border-white/10 text-center text-[11px] text-gray-400">
+                            <div class="flex flex-col items-center gap-1">
+                                <i class="fa-solid fa-shield-halved text-brand-gold text-base"></i>
+                                <span>Compra 100% Segura</span>
+                            </div>
+                            <div class="flex flex-col items-center gap-1">
+                                <i class="fa-solid fa-box-open text-brand-gold text-base"></i>
+                                <span>Produto Lacrado Original</span>
+                            </div>
+                            <div class="flex flex-col items-center gap-1">
+                                <i class="fa-solid fa-rotate-left text-brand-gold text-base"></i>
+                                <span>Garantia de Satisfação</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: BARRA DE CONFIANÇA (Trust Banner) -->
+        <section class="border-y border-white/10 bg-brand-card/80 py-6 px-4 my-8">
+            <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+                
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 text-brand-gold flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h4 class="text-xs font-bold text-white">Compra 100% Segura</h4>
+                    <p class="text-[11px] text-gray-400">Criptografia de ponta a ponta</p>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 text-brand-gold flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h4 class="text-xs font-bold text-white">Envio Rápido</h4>
+                    <p class="text-[11px] text-gray-400">Despacho prioritário para todo o Brasil</p>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 text-brand-gold flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h4 class="text-xs font-bold text-white">Garantia Oficial</h4>
+                    <p class="text-[11px] text-gray-400">Loja Oficial Caffeine Army</p>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 text-brand-gold flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-credit-card"></i>
+                    </div>
+                    <h4 class="text-xs font-bold text-white">Até 6x Sem Juros</h4>
+                    <p class="text-[11px] text-gray-400">Ou com 10% OFF no Pix</p>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 p-2 col-span-2 md:col-span-1">
+                    <div class="w-10 h-10 rounded-full bg-brand-gold/10 text-brand-gold flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h4 class="text-xs font-bold text-white">Suporte Especializado</h4>
+                    <p class="text-[11px] text-gray-400">Atendimento humanizado pós-venda</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: BENEFÍCIOS FUNCIONAIS -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">CIÊNCIA DA PERFORMANCE</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                    Por que o SuperCoffee substitui qualquer café ou energético comum?
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-3">
+                    Uma sinergia perfeita entre neurociência, suplementação funcional e sabor indulgente de chocolate ao leite.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Benefit 1 -->
+                <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-chocolate to-black border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-bolt-lightning"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Energia Fluida sem "Crash"</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        A combinação inteligente de cafeína com ativos funcionais proporciona estado de alerta prolongado e clareza mental, eliminando a agitação nervosa e a queda súbita do café tradicional.
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-chocolate to-black border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-cookie-bite"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Sabor Indulgente Língua de Gato</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Sabor autêntico de chocolate ao leite que transforma seu momento de foco em um verdadeiro ritual prazeroso. Zero sabor de remédio ou suplemento amargo.
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-chocolate to-black border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-dna"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Stack Funcional Completo</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Enriquecido com L-Carnitina, Coenzima Q10, Taurina, Canela e Cacau Alcalino. Suporte sinérgico para a disposição física e saúde mitocondrial.
+                    </p>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-chocolate to-black border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-mug-saucer"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">30 Porções de Purismo</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Rende 30 porções exatas de 10g na lata de 380g. Rápida dissolução instantânea em água quente ou fria, perfeita para seu pré-treino ou rotina matinal.
+                    </p>
+                </div>
+
+                <!-- Benefit 5 -->
+                <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-chocolate to-black border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">100% Vegano e Sem Glúten</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Formulado rigorosamente sem glúten e com ingredientes de origem vegetal, permitindo que você atinja seus objetivos de performance com máxima pureza alimentar.
+                    </p>
+                </div>
+
+                <!-- Benefit 6 -->
+                <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-chocolate to-black border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Potência Validada (16+)</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Recomendado para jovens e adultos a partir de 16 anos. Dose calibrada para quem precisa de resultados concretos nos estudos, trabalho de alta pressão e treinos intensos.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: POR QUE ESCOLHER ESTE PRODUTO (Tabela Comparativa) -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="bg-brand-card rounded-3xl p-6 sm:p-10 border border-white/10 shadow-2xl relative overflow-hidden">
+                <div class="text-center max-w-3xl mx-auto mb-10">
+                    <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">COMPARATIVO DE PERFORMANCE</span>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-white mt-2">
+                        SuperCoffee Língua de Gato vs. Alternativas Comuns
+                    </h2>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead>
+                            <tr class="border-b border-white/10 text-xs uppercase tracking-wider text-gray-400">
+                                <th class="py-4 px-4">Atributo / Benefício</th>
+                                <th class="py-4 px-4 bg-brand-gold/10 text-brand-gold font-extrabold rounded-t-xl text-center">SuperCoffee Língua de Gato</th>
+                                <th class="py-4 px-4 text-center">Café Solúvel Comum</th>
+                                <th class="py-4 px-4 text-center">Energéticos Tradicionais</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-white/5 text-gray-300">
+                            <tr>
+                                <td class="py-4 px-4 font-semibold text-white">Sabor Indulgente de Chocolate</td>
+                                <td class="py-4 px-4 bg-brand-gold/10 text-center text-brand-green font-bold"><i class="fa-solid fa-circle-check text-base"></i> SIM (Língua de Gato)</td>
+                                <td class="py-4 px-4 text-center text-red-400"><i class="fa-solid fa-circle-xmark"></i> Amargo / Ácido</td>
+                                <td class="py-4 px-4 text-center text-red-400"><i class="fa-solid fa-circle-xmark"></i> Sabor Sintético</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-4 font-semibold text-white">Energia Fluida sem "Crash"</td>
+                                <td class="py-4 px-4 bg-brand-gold/10 text-center text-brand-green font-bold"><i class="fa-solid fa-circle-check text-base"></i> SIM (Foco Estável)</td>
+                                <td class="py-4 px-4 text-center text-red-400"><i class="fa-solid fa-circle-xmark"></i> Queda Rápida</td>
+                                <td class="py-4 px-4 text-center text-red-400"><i class="fa-solid fa-circle-xmark"></i> Pico e Agitação</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-4 font-semibold text-white">Ativos Adicionais (Q10, Carnitina, Taurina)</td>
+                                <td class="py-4 px-4 bg-brand-gold/10 text-center text-brand-green font-bold"><i class="fa-solid fa-circle-check text-base"></i> SIM (Fórmula Avançada)</td>
+                                <td class="py-4 px-4 text-center text-red-400"><i class="fa-solid fa-circle-xmark"></i> Não Possui</td>
+                                <td class="py-4 px-4 text-center text-amber-400"><i class="fa-solid fa-triangle-exclamation"></i> Raro / Repleto de Açúcar</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-4 font-semibold text-white">Rendimento Consistente</td>
+                                <td class="py-4 px-4 bg-brand-gold/10 text-center text-brand-green font-bold"><i class="fa-solid fa-circle-check text-base"></i> 30 Doses exatas (380g)</td>
+                                <td class="py-4 px-4 text-center text-gray-400">Variável</td>
+                                <td class="py-4 px-4 text-center text-red-400"><i class="fa-solid fa-circle-xmark"></i> Lata Única</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-4 font-semibold text-white">Fórmula Vegana & Sem Glúten</td>
+                                <td class="py-4 px-4 bg-brand-gold/10 text-center text-brand-green font-bold rounded-b-xl"><i class="fa-solid fa-circle-check text-base"></i> SIM</td>
+                                <td class="py-4 px-4 text-center text-brand-green">Sim</td>
+                                <td class="py-4 px-4 text-center text-gray-400">Raro</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 6: COMO FUNCIONA (Passo a Passo de Preparo) -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">RITUAL SIMPLES E PRÁTICO</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                    Como preparar seu ritual de alta performance
+                </h2>
+                <p class="text-gray-400 text-sm mt-2">Em menos de 1 minuto, obtenha uma bebida aveludada e altamente funcional.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Step 1 -->
+                <div class="bg-brand-card/60 p-6 rounded-2xl border border-white/10 relative text-center flex flex-col items-center">
+                    <span class="absolute top-3 left-4 text-3xl font-heading font-black text-white/10">01</span>
+                    <div class="w-14 h-14 rounded-full bg-brand-gold/10 border border-brand-gold/30 text-brand-gold flex items-center justify-center text-2xl mb-4 mt-2">
+                        <i class="fa-solid fa-spoon"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-white text-lg mb-2">A Medida Certa</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">Adicione 1 colher dosadora (10g) do SuperCoffee Língua de Gato na sua xícara ou copo favorito.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-brand-card/60 p-6 rounded-2xl border border-white/10 relative text-center flex flex-col items-center">
+                    <span class="absolute top-3 left-4 text-3xl font-heading font-black text-white/10">02</span>
+                    <div class="w-14 h-14 rounded-full bg-brand-gold/10 border border-brand-gold/30 text-brand-gold flex items-center justify-center text-2xl mb-4 mt-2">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-white text-lg mb-2">Água ou Bebida Vegetal</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">Despeje de 100ml a 150ml de água quente (ou fria) ou a sua bebida vegetal preferida.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-brand-card/60 p-6 rounded-2xl border border-white/10 relative text-center flex flex-col items-center">
+                    <span class="absolute top-3 left-4 text-3xl font-heading font-black text-white/10">03</span>
+                    <div class="w-14 h-14 rounded-full bg-brand-gold/10 border border-brand-gold/30 text-brand-gold flex items-center justify-center text-2xl mb-4 mt-2">
+                        <i class="fa-solid fa-rotate text-brand-gold"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-white text-lg mb-2">Mistura Aveludada</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">Misture bem com uma colher ou mini-mixer manual até obter uma textura cremosa e espumosa.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-brand-card/60 p-6 rounded-2xl border border-white/10 relative text-center flex flex-col items-center">
+                    <span class="absolute top-3 left-4 text-3xl font-heading font-black text-white/10">04</span>
+                    <div class="w-14 h-14 rounded-full bg-brand-gold/10 border border-brand-gold/30 text-brand-gold flex items-center justify-center text-2xl mb-4 mt-2">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-white text-lg mb-2">Sinta o Efeito</h3>
+                    <p class="text-xs text-gray-300 leading-relaxed">Sinta instantaneamente o aroma marcante de chocolate e desfrute de horas seguidas de foco contínuo.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO 7: DEMONSTRAÇÃO VISUAL SHOWCASE -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+            <div class="bg-gradient-to-br from-brand-chocolate/40 via-brand-card to-black p-8 sm:p-12 rounded-3xl border border-brand-gold/30 text-center relative overflow-hidden shadow-2xl">
+                <div class="max-w-2xl mx-auto mb-8">
+                    <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">EXPERIÊNCIA MULTISSENSORIAL</span>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-white mt-2">
+                        "Do primeiro gole ao último segundo de foco."
+                    </h2>
+                    <p class="text-gray-300 text-sm mt-2">Veja a dissolução aveludada e a cremosidade do sabor Língua de Gato.</p>
+                </div>
+
+                <!-- Simulated Interactive Video / GIF Container -->
+                <div class="relative max-w-3xl mx-auto rounded-2xl overflow-hidden border border-white/20 aspect-video bg-black flex items-center justify-center group shadow-2xl">
+                    <img src="https://placehold.co/800x450/18181B/E5C158?text=Demonstra%C3%A7%C3%A3o+de+Preparo+Cremoso%0ASuperCoffee+L%C3%ADngua+de+Gato" 
+                         alt="Demonstração do produto preparando com espuma cremosa" 
+                         class="w-full h-full object-cover">
+                    
+                    <a href="https://www.mercadolivre.com.br/supercoffee-lingua-de-gato-380g-caffeine-army/p/MLB42684445?pdp_filters=item_id%3AMLB5400016542&matt_tool=38524122&ua=o3B2pFoeSzziTLvgR6lKvqni_RBAKWqc__HyRKc2qZgi3VBt#origin=share&sid=share&wid=MLB5400016542&action=copy" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition flex items-center justify-center">
+                        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-brand-gold text-black flex items-center justify-center text-2xl sm:text-3xl font-bold shadow-2xl transform group-hover:scale-110 transition">
+                            <i class="fa-solid fa-play ml-1"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 8: ESPECIFICAÇÕES TÉCNICAS -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="text-center mb-8">
+                <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">TRANSPARÊNCIA TOTAL</span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-white mt-1">Ficha Técnica Oficial</h2>
+            </div>
+
+            <div class="bg-brand-card rounded-2xl border border-white/10 overflow-hidden text-sm">
+                <div class="divide-y divide-white/5">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 p-4 bg-white/5 font-semibold text-white">
+                        <div>Nome do Produto</div>
+                        <div class="sm:col-span-2 text-gray-300 font-normal">SuperCoffee Língua de Gato 380g</div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 p-4 text-white">
+                        <div class="font-semibold">Marca</div>
+                        <div class="sm:col-span-2 text-gray-300">Caffeine Army® Oficial</div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 p-4 bg-white/5 text-white">
+                        <div class="font-semibold">Conteúdo Líquido & Rendimento</div>
+                        <div class="sm:col-span-2 text-gray-300">380g (30 porções de 10g)</div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 p-4 text-white">
+                        <div class="font-semibold">Sabor</div>
+                        <div class="sm:col-span-2 text-gray-300">Chocolate ao Leite (Língua de Gato)</div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 p-4 bg-white/5 text-white">
+                        <div class="font-semibold">Ativos Principais</div>
+                        <div class="sm:col-span-2 text-gray-300">Cafeína, Cacau Alcalino, Canela, L-Carnitina, Coenzima Q10, Taurina</div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 p-4 text-white">
+                        <div class="font-semibold">Restrições Alimentares</div>
+                        <div class="sm:col-span-2 text-gray-300">100% Vegano, Sem Glúten</div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 p-4 bg-white/5 text-white">
+                        <div class="font-semibold">Idade Mínima Recomendada</div>
+                        <div class="sm:col-span-2 text-gray-300">16 anos</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 9: AVALIAÇÕES REAIS DE CLIENTES -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">PROVA SOCIAL VERIFICADA</span>
+                <h2 class="font-heading text-3xl font-extrabold text-white mt-2">O que dizem os mais de 10.000 compradores</h2>
+            </div>
+
+            <!-- AI Summary Box -->
+            <div class="bg-gradient-to-r from-brand-card via-brand-chocolate/20 to-brand-card p-6 rounded-2xl border border-brand-gold/30 mb-8 max-w-3xl mx-auto">
+                <div class="flex items-center gap-2 text-brand-gold font-bold text-xs uppercase tracking-wider mb-2">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <span>Resumo Inteligente de Opiniões</span>
+                </div>
+                <p class="text-gray-200 text-sm leading-relaxed italic">
+                    "Os clientes destacam o <strong class="text-white font-semibold">sabor surpreendente de chocolate ao leite Língua de Gato</strong>, a <strong class="text-white font-semibold">energia constante sem causar agitação nervosa</strong> e a <strong class="text-white font-semibold">facilidade de diluição rápida</strong>. Nota média de 4,9 estrelas com mais de 10.500 opiniões confirmadas."
+                </p>
+            </div>
+
+            <!-- Reviews Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Review Card 1 -->
+                <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex text-brand-gold text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] text-brand-green font-semibold flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check"></i> Compra Verificada
+                            </span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm leading-relaxed mb-4">
+                            "Amo, não fico mais sem! O sabor de Língua de Gato é surreal, parece sobremesa mas me dá uma disposição incrível para trabalhar a manhã inteira sem aquele nervosismo do café puro."
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-white/5 flex justify-between items-center text-xs">
+                        <span class="font-bold text-white">Mariana S.</span>
+                        <span class="text-gray-500">São Paulo, SP</span>
+                    </div>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex text-brand-gold text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] text-brand-green font-semibold flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check"></i> Compra Verificada
+                            </span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm leading-relaxed mb-4">
+                            "Já é a terceira lata que compro. Dissolve super rápido no mixer e a energia é muito limpa. Vale cada centavo do investimento pelo rendimento de 30 dias."
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-white/5 flex justify-between items-center text-xs">
+                        <span class="font-bold text-white">Lucas M.</span>
+                        <span class="text-gray-500">Curitiba, PR</span>
+                    </div>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex text-brand-gold text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] text-brand-green font-semibold flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check"></i> Compra Verificada
+                            </span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm leading-relaxed mb-4">
+                            "Muito gostoso e não dá agitação. É o único suplemento funcional que eu tomo com vontade de repetir. O sabor de chocolate ao leite é perfeito!"
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-white/5 flex justify-between items-center text-xs">
+                        <span class="font-bold text-white">Camila R.</span>
+                        <span class="text-gray-500">Belo Horizonte, MG</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO 10: PERGUNTAS FREQUENTES (FAQ Accordion) -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">DÚVIDAS FREQUENTES</span>
+                <h2 class="font-heading text-3xl font-extrabold text-white mt-2">Perguntas e Respostas</h2>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <div class="bg-brand-card border border-white/10 rounded-xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-heading font-bold text-white flex justify-between items-center hover:bg-white/5 transition">
+                        <span>Quanto tempo dura uma lata de SuperCoffee 380g?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform"></i>
+                    </button>
+                    <div class="px-5 pb-5 hidden text-gray-300 text-sm leading-relaxed">
+                        A lata de 380g contém exatamente 30 porções de 10g. Consumindo 1 dose diária, a lata dura 30 dias completos de uso contínuo.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-brand-card border border-white/10 rounded-xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-heading font-bold text-white flex justify-between items-center hover:bg-white/5 transition">
+                        <span>O SuperCoffee Língua de Gato contém glúten?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform"></i>
+                    </button>
+                    <div class="px-5 pb-5 hidden text-gray-300 text-sm leading-relaxed">
+                        Não. O produto é rigorosamente formulado sem glúten e também é 100% vegano.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-brand-card border border-white/10 rounded-xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-heading font-bold text-white flex justify-between items-center hover:bg-white/5 transition">
+                        <span>Qual é o melhor horário para consumir?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform"></i>
+                    </button>
+                    <div class="px-5 pb-5 hidden text-gray-300 text-sm leading-relaxed">
+                        Recomendamos o consumo pela manhã para começar o dia com energia total, ou cerca de 30 a 45 minutos antes de atividades físicas, estudos ou reuniões que exijam alta foco mental.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-brand-card border border-white/10 rounded-xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-heading font-bold text-white flex justify-between items-center hover:bg-white/5 transition">
+                        <span>Qual a idade mínima recomendada?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform"></i>
+                    </button>
+                    <div class="px-5 pb-5 hidden text-gray-300 text-sm leading-relaxed">
+                        A recomendação do fabricante é para pessoas a partir de 16 anos, devido à presença de cafeína concentrada e ativos funcionais.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-brand-card border border-white/10 rounded-xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-heading font-bold text-white flex justify-between items-center hover:bg-white/5 transition">
+                        <span>Quais são as opções de pagamento e parcelamento?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform"></i>
+                    </button>
+                    <div class="px-5 pb-5 hidden text-gray-300 text-sm leading-relaxed">
+                        Você pode pagar via Pix com 10% de desconto por apenas R$ 165,60 à vista, ou parcelar em até 6x de R$ 30,66 sem juros no cartão de crédito (com opções de até 8x sem juros no Mercado Livre).
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO 11: GARANTIA E POLÍTICA DE CONFIANÇA -->
+        <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="bg-gradient-to-br from-brand-card via-black to-brand-card p-8 rounded-3xl gold-border-glow text-center relative">
+                <div class="w-16 h-16 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center text-3xl mx-auto mb-4 border border-brand-gold/40">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="font-heading text-2xl font-extrabold text-white mb-2">Sua Compra Protegida & Risco Zero</h3>
+                <p class="text-gray-300 text-sm leading-relaxed max-w-2xl mx-auto">
+                    Garantimos a entrega do seu SuperCoffee Língua de Gato 380g lacrado e 100% original da Caffeine Army®. O processamento é realizado de forma segura através do ecossistema do Mercado Livre com garantia total de recebimento ou seu dinheiro volta.
+                </p>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 12: CTA FINAL -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-brand-dark via-brand-chocolate/20 to-black border-t border-white/10 text-center relative">
+            <div class="max-w-4xl mx-auto">
+                <span class="bg-brand-gold text-black font-extrabold text-xs px-3 py-1 rounded-full uppercase tracking-widest mb-4 inline-block">
+                    ⚡ ESTOQUE PRIORITÁRIO
+                </span>
+                
+                <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-white mb-4">
+                    Eleve sua energia e transforme sua rotina hoje mesmo.
+                </h2>
+                
+                <p class="text-gray-300 text-base sm:text-lg mb-6 max-w-2xl mx-auto">
+                    Garanta sua lata de SuperCoffee Língua de Gato 380g com o valor promocional no Pix e Frete Rápido para todo o Brasil.
+                </p>
+
+                <div class="text-2xl sm:text-3xl font-heading font-bold text-brand-green mb-6">
+                    Apenas 6x de R$ 30,66 sem juros <span class="text-gray-400 font-normal text-lg">ou R$ 165,60 à vista</span>
+                </div>
+
+                <div class="max-w-md mx-auto">
+                    <a href="https://www.mercadolivre.com.br/supercoffee-lingua-de-gato-380g-caffeine-army/p/MLB42684445?pdp_filters=item_id%3AMLB5400016542&matt_tool=38524122&ua=o3B2pFoeSzziTLvgR6lKvqni_RBAKWqc__HyRKc2qZgi3VBt#origin=share&sid=share&wid=MLB5400016542&action=copy" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="btn-gold-glow block w-full py-5 px-8 rounded-xl font-heading font-extrabold text-black text-xl uppercase tracking-wider group shadow-2xl">
+                        <div class="flex items-center justify-center gap-3">
+                            <span>CONFIRA O PRODUTO AGORA</span>
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Bottom Badges -->
+                <div class="flex flex-wrap items-center justify-center gap-6 mt-8 text-xs text-gray-400">
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-bolt text-brand-gold"></i> Pix 10% OFF</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-credit-card text-brand-gold"></i> Até 6x Sem Juros</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-truck-fast text-brand-gold"></i> Despacho Imediato</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-8 border-t border-white/10 bg-black text-center text-gray-500 text-xs px-4">
+        <div class="max-w-7xl mx-auto space-y-3">
+            <p>© 2026 Caffeine Army® - Todos os direitos reservados.</p>
+            <p>SuperCoffee Língua de Gato 380g. Suplemento alimentar em pó de uso adulto (16+).</p>
+            <p class="text-[10px] text-gray-600">
+                Página promocional com redirecionamento de checkout seguro para o revendedor oficial cadastrado no Mercado Livre.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA Bar -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-brand-dark/95 border-t border-brand-gold/30 p-3 z-50 backdrop-blur-lg flex items-center justify-between gap-3 shadow-2xl">
+        <div>
+            <div class="text-[10px] text-gray-400 line-through">R$ 184,00</div>
+            <div class="text-lg font-extrabold text-brand-green leading-none">R$ 165,60</div>
+            <div class="text-[10px] text-brand-gold font-semibold">6x de R$ 30,66</div>
+        </div>
+        <a href="https://www.mercadolivre.com.br/supercoffee-lingua-de-gato-380g-caffeine-army/p/MLB42684445?pdp_filters=item_id%3AMLB5400016542&matt_tool=38524122&ua=o3B2pFoeSzziTLvgR6lKvqni_RBAKWqc__HyRKc2qZgi3VBt#origin=share&sid=share&wid=MLB5400016542&action=copy" 
+           target="_blank" 
+           rel="noopener" 
+           class="btn-gold-glow flex-1 py-3 px-4 rounded-lg font-heading font-bold text-black text-xs uppercase tracking-wider text-center">
+            CONFIRA O PRODUTO
+        </a>
+    </div>
+
+    <!-- Lightbox Modal for Images -->
+    <div id="lightbox" class="fixed inset-0 bg-black/90 z-50 hidden items-center justify-center p-4 backdrop-blur-md" onclick="closeLightbox()">
+        <div class="relative max-w-4xl w-full text-center">
+            <button onclick="closeLightbox()" class="absolute -top-10 right-0 text-white text-2xl font-bold hover:text-brand-gold">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="Zoom do Produto" class="max-h-[80vh] mx-auto rounded-xl object-contain">
+        </div>
+    </div>
+
+    <!-- Toast Notification (Social Proof) -->
+    <div id="toast" class="fixed bottom-20 left-4 sm:left-6 z-40 bg-brand-card/95 border border-brand-gold/40 text-white p-3.5 rounded-xl shadow-2xl flex items-center gap-3 transform translate-y-32 opacity-0 transition-all duration-500 max-w-xs">
+        <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center text-sm font-bold flex-shrink-0">
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <div class="text-xs">
+            <p class="font-bold text-white"><span id="toast-name">Mariana P.</span> de <span id="toast-city">São Paulo</span></p>
+            <p class="text-gray-300 text-[11px]">Comprou 1x SuperCoffee 380g há 3 min</p>
+        </div>
+    </div>
+
+    <!-- JavaScript Interactions -->
+    <script>
+        // Gallery Switcher Function
+        function changeImage(src, btn) {
+            const mainImg = document.getElementById('main-product-img');
+            mainImg.src = src;
+
+            // Highlight border active
+            document.querySelectorAll('.thumb-btn').forEach(b => {
+                b.classList.remove('border-brand-gold');
+                b.classList.add('border-transparent');
+            });
+            btn.classList.remove('border-transparent');
+            btn.classList.add('border-brand-gold');
+        }
+
+        // Lightbox Functions
+        function openLightbox() {
+            const mainImg = document.getElementById('main-product-img').src;
+            document.getElementById('lightbox-img').src = mainImg;
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('flex');
+            lightbox.classList.add('hidden');
+        }
+
+        // FAQ Toggle
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Timer Countdown Simulation
+        function startTimer(durationInSeconds) {
+            let timer = durationInSeconds;
+            const display = document.getElementById('timer');
+            
+            setInterval(function () {
+                let hours = parseInt(timer / 3600, 10);
+                let minutes = parseInt((timer % 3600) / 60, 10);
+                let seconds = parseInt(timer % 60, 10);
+
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                if (display) {
+                    display.textContent = hours + ":" + minutes + ":" + seconds;
+                }
+
+                if (--timer < 0) {
+                    timer = durationInSeconds;
+                }
+            }, 1000);
+        }
+
+        // Social Proof Toast Loop
+        const buyers = [
+            { name: "Carlos M.", city: "Curitiba" },
+            { name: "Fernanda R.", city: "Rio de Janeiro" },
+            { name: "Gustavo K.", city: "Belo Horizonte" },
+            { name: "Beatriz S.", city: "Campinas" },
+            { name: "Rodrigo T.", city: "Porto Alegre" }
+        ];
+
+        function showSocialProof() {
+            const toast = document.getElementById('toast');
+            if (!toast) return;
+
+            const randomBuyer = buyers[Math.floor(Math.random() * buyers.length)];
+            document.getElementById('toast-name').textContent = randomBuyer.name;
+            document.getElementById('toast-city').textContent = randomBuyer.city;
+
+            // Show Toast
+            toast.classList.remove('translate-y-32', 'opacity-0');
+
+            // Hide Toast after 4 seconds
+            setTimeout(() => {
+                toast.classList.add('translate-y-32', 'opacity-0');
+            }, 4000);
+        }
+
+        // Initialize on Load
+        window.onload = function() {
+            // Start 1h 57m countdown
+            startTimer(7062);
+
+            // Show social proof popup after 3s and repeat every 12s
+            setTimeout(showSocialProof, 3000);
+            setInterval(showSocialProof, 12000);
+        };
+    </script>
+</body>
+</html>
